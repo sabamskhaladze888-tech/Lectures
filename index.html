@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#070a10" />
+    <title>2rism — Discover the most engaging places</title>
+    <meta
+      name="description"
+      content="Find your next favorite place with 2rism. Explore destinations, hotels, activities, and travel stories."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main>
+      <section class="hero" id="home" aria-labelledby="hero-title">
+        <div class="hero-backdrop" aria-hidden="true"></div>
+        <div class="hero-content page-wrap">
+          <header class="site-header">
+            <a class="brand brand-light" href="#home" aria-label="2rism home">
+              <span>2rism</span><span class="brand-spark" aria-hidden="true">↗</span>
+            </a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+              <a href="#home" class="active">Home</a>
+              <a href="#hotels">Hotels</a>
+              <a href="#hotels">Restaurants</a>
+              <a href="#activities">Tours</a>
+              <a href="#destinations">Destinations</a>
+              <a href="#activities">Activities</a>
+              <a href="#footer">Contact</a>
+            </nav>
+
+            <div class="account-area">
+              <div class="account-copy"><span>Hello</span><strong>Alex Nesrin</strong></div>
+              <div class="avatar" aria-label="Alex Nesrin">AN</div>
+            </div>
+            <button class="menu-toggle" type="button" aria-label="Menu">
+              <span></span><span></span><span></span>
+            </button>
+          </header>
+
+          <div class="hero-copy">
+            <h1 id="hero-title">Discover the most engaging places</h1>
+            <a class="globe-button" href="#destinations">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M3.8 12h16.4M12 3.5c2.3 2.3 3.4 5.1 3.4 8.5S14.3 18.2 12 20.5C9.7 18.2 8.6 15.4 8.6 12S9.7 5.8 12 3.5Z"></path></svg>
+              Discover on 3D Globe
+            </a>
+          </div>
+
+          <form class="search-panel" action="#destinations" aria-label="Find a trip">
+            <label class="search-field location-field">
+              <span class="field-icon pin-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M19 10.2c0 5-7 10.3-7 10.3S5 15.2 5 10.2a7 7 0 1 1 14 0Z"></path><circle cx="12" cy="10" r="2.2"></circle></svg>
+              </span>
+              <span class="field-copy"><span class="field-label">Location</span><input type="text" name="location" placeholder="Explore nearby destinations" /></span>
+            </label>
+            <label class="search-field">
+              <span class="field-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="7" cy="17" r="2.4"></circle><circle cx="17.5" cy="17" r="2.4"></circle><path d="m7 17 4-8h3l3.5 8M9.5 12h6M9.8 7h2.5"></path></svg>
+              </span>
+              <span class="field-copy"><span class="field-label">Activity</span><select name="activity"><option>All Activities</option><option>Sailing</option><option>Climbing</option><option>Hiking</option></select></span>
+            </label>
+            <label class="search-field">
+              <span class="field-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="4.5" y="6.5" width="15" height="13" rx="2"></rect><path d="M8 4.5v4M16 4.5v4M4.5 10.5h15"></path></svg>
+              </span>
+              <span class="field-copy"><span class="field-label">When</span><input type="text" name="date" placeholder="Choose a Date" /></span>
+            </label>
+            <label class="search-field guests-field">
+              <span class="field-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"></circle><path d="M3.8 19a5.2 5.2 0 0 1 10.4 0M16 6.5a2.5 2.5 0 0 1 0 4.9M16.6 14a4 4 0 0 1 3.6 4"></path></svg>
+              </span>
+              <span class="field-copy"><span class="field-label">Guests</span><select name="guests"><option>1 guest</option><option>2 guests</option><option>3 guests</option><option>4+ guests</option></select></span>
+            </label>
+            <button class="search-submit" type="submit" aria-label="Search destinations">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.2"></circle><path d="m15.5 15.5 4.2 4.2"></path></svg>
+            </button>
+          </form>
+          <a class="scroll-cue" href="#destinations"><span></span>Scroll to explore</a>
+        </div>
+      </section>
+
+      <section class="section" id="destinations" aria-labelledby="destinations-title">
+        <div class="page-wrap">
+          <div class="section-heading">
+            <h2 id="destinations-title">Popular Destinations</h2>
+            <a class="view-link" href="#destinations">View all <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="destination-grid">
+            <a class="destination-card" href="#hotels"><img src="assets/dest-big-sur.jpg" alt="Rugged Big Sur coastline above the Pacific" /><span class="card-title">Big Sur</span><span class="card-meta">California, USA</span></a>
+            <a class="destination-card" href="#hotels"><img src="assets/dest-prescott.jpg" alt="Desert mountains near Prescott, Arizona" /><span class="card-title">Prescott</span><span class="card-meta">Arizona, USA</span></a>
+            <a class="destination-card" href="#hotels"><img src="assets/dest-fort-myers.jpg" alt="Clear blue water along a Florida beach" /><span class="card-title">Fort Myers</span><span class="card-meta">Florida, USA</span></a>
+            <a class="destination-card" href="#hotels"><img src="assets/dest-tucson.jpg" alt="Warm desert landscape and distant mountains" /><span class="card-title">Tucson</span><span class="card-meta">Arizona, USA</span></a>
+            <a class="destination-card" href="#hotels"><img src="assets/dest-st-joseph.jpg" alt="Red and white lighthouse on Lake Michigan" /><span class="card-title">St. Joseph</span><span class="card-meta">Michigan, USA</span></a>
+            <a class="destination-card" href="#hotels"><img src="assets/dest-madrid.jpg" alt="Madrid rooftops at sunset" /><span class="card-title">Madrid</span><span class="card-meta">Spain</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-top-tight" id="hotels" aria-labelledby="hotels-title">
+        <div class="page-wrap">
+          <div class="section-heading">
+            <h2 id="hotels-title">Hotels and Restaurants</h2>
+            <a class="view-link" href="#hotels">View all <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="hotel-grid">
+            <article class="hotel-card">
+              <div class="image-frame hotel-image"><img src="assets/hotel-santa-rosa.jpg" alt="Seaside resort with a pool and sun loungers" /><button class="save-button" type="button" aria-label="Save Monastero Santa Rosa Hotel and Spa">♡</button></div>
+              <h3>Monastero Santa Rosa Hotel &amp; Spa</h3>
+              <div class="hotel-meta"><span class="location-label"><span aria-hidden="true">⌖</span> Salerno, Italy</span><span class="rating" aria-label="5 out of 5 stars">★★★★★</span></div>
+            </article>
+            <article class="hotel-card">
+              <div class="image-frame hotel-image"><img src="assets/hotel-tremezzo.jpg" alt="Grand Italian hotel on the shore of Lake Como" /><button class="save-button" type="button" aria-label="Save Grand Hotel Tremezzo">♡</button></div>
+              <h3>Grand Hotel Tremezzo</h3>
+              <div class="hotel-meta"><span class="location-label"><span aria-hidden="true">⌖</span> Lake Como, Italy</span><span class="rating" aria-label="4 out of 5 stars">★★★★<span class="star-muted">★</span></span></div>
+            </article>
+            <article class="hotel-card">
+              <div class="image-frame hotel-image"><img src="assets/hotel-udaipur.jpg" alt="Elegant hotel with a pool and tropical greenery" /><button class="save-button" type="button" aria-label="Save The Oberoi Udaivilas">♡</button></div>
+              <h3>The Oberoi Udaivilas, Udaipur</h3>
+              <div class="hotel-meta"><span class="location-label"><span aria-hidden="true">⌖</span> Udaipur, India</span><span class="rating" aria-label="4 out of 5 stars">★★★★<span class="star-muted">★</span></span></div>
+            </article>
+            <article class="hotel-card">
+              <div class="image-frame hotel-image"><img src="assets/hotel-beverly-hills.jpg" alt="Sunny luxury hotel pool surrounded by palm trees" /><button class="save-button" type="button" aria-label="Save AKA Beverly Hills">♡</button></div>
+              <h3>AKA Beverly Hills</h3>
+              <div class="hotel-meta"><span class="location-label"><span aria-hidden="true">⌖</span> Los Angeles, United States</span><span class="rating" aria-label="5 out of 5 stars">★★★★★</span></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-top-tight" id="tips" aria-labelledby="tips-title">
+        <div class="page-wrap">
+          <div class="section-heading">
+            <h2 id="tips-title">Travel Tips and Advice</h2>
+            <a class="view-link" href="#tips">View all <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="tips-grid">
+            <article class="tip-card">
+              <a class="tip-image image-frame" href="#tips"><img src="assets/tip-ice-cream-crawl.jpg" alt="A lively city street ready for an afternoon walk" /></a>
+              <div class="tip-copy">
+                <h3><a href="#tips">East Village Ice Cream Crawl</a></h3>
+                <p>We will stop at five different world-class ice cream shops on this 1.5 mile 1.5 hour tour. At each ice cream shop, we’ll explore the story behind the business and see what makes the ice cream unique as you savor every bite.</p>
+                <div class="article-meta"><span>◷ &nbsp;Today</span><span>♙ &nbsp;Maria Philips</span><span>◯ &nbsp;2</span></div>
+              </div>
+            </article>
+            <article class="tip-card">
+              <a class="tip-image image-frame" href="#tips"><img src="assets/tip-photo-walk.jpg" alt="Whitewashed Mykonos steps leading down to the blue sea" /></a>
+              <div class="tip-copy">
+                <h3><a href="#tips">Brooklyn Bridge cinematic photo walk</a></h3>
+                <p>This experience takes place at the Brooklyn Bridge and Brooklyn Bridge, but I’m always open to capture clients at different locations upon request for an additional charge.</p>
+                <div class="article-meta"><span>◷ &nbsp;Today</span><span>♙ &nbsp;James Calzoni</span><span>◯ &nbsp;17</span></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-top-tight" id="activities" aria-labelledby="activities-title">
+        <div class="page-wrap">
+          <div class="section-heading">
+            <h2 id="activities-title">Activities</h2>
+            <a class="view-link" href="#activities">View all <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="activity-grid">
+            <a class="activity-card" href="#activities"><span class="image-frame"><img src="assets/activity-sailing.jpg" alt="Sailboat moving across a blue sea" /></span><strong>Sailing</strong></a>
+            <a class="activity-card" href="#activities"><span class="image-frame"><img src="assets/activity-climbing.jpg" alt="Climber scaling a textured rock face" /></span><strong>Climbing</strong></a>
+            <a class="activity-card" href="#activities"><span class="image-frame"><img src="assets/activity-skiing.jpg" alt="Skier carving through fresh mountain snow" /></span><strong>Skiing</strong></a>
+            <a class="activity-card" href="#activities"><span class="image-frame"><img src="assets/activity-hiking.jpg" alt="Hiker following a mountain trail" /></span><strong>Hiking</strong></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-section section" id="about" aria-labelledby="about-title">
+        <div class="page-wrap about-layout">
+          <div class="about-copy">
+            <h2 id="about-title">About Us</h2>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse a sapien justo. Nulla facilisi tristique imperdiet. Nullam a placerat odio. Sed in ex augue. Aliquam porta consectetur lorem sit amet ultrices. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+            <a class="view-link read-more" href="#about">Read more <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="about-image image-frame"><img src="assets/about-team.jpg" alt="Travel team planning a trip together around a laptop" /></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="footer">
+      <div class="page-wrap">
+        <div class="footer-grid">
+          <div class="footer-brand-block">
+            <a class="brand" href="#home" aria-label="2rism home"><span>2rism</span><span class="brand-spark">↗</span></a>
+            <p>We always make our customers happy by providing as many choices as possible.</p>
+            <div class="social-links" aria-label="Social links">
+              <a href="#footer" aria-label="Facebook">f</a><a href="#footer" aria-label="Twitter">𝕏</a><a href="#footer" aria-label="Instagram">◎</a>
+            </div>
+          </div>
+          <div class="footer-column"><h3>About</h3><a href="#about">About Us</a><a href="#about">Features</a><a href="#about">News</a><a href="#about">Menu</a></div>
+          <div class="footer-column"><h3>Company</h3><a href="#about">Why 2rism</a><a href="#about">Partner With Us</a><a href="#tips">FAQ</a><a href="#tips">Blog</a></div>
+          <div class="footer-column"><h3>Support</h3><a href="#footer">Account</a><a href="#footer">Support Center</a><a href="#footer">Feedback</a><a href="#footer">Contact Us</a></div>
+          <div class="newsletter">
+            <h3>Subscribe on our destination review newsletters</h3>
+            <form action="#footer" class="newsletter-form">
+              <label class="newsletter-input"><span aria-hidden="true">✉</span><input type="email" name="email" placeholder="Your Email" aria-label="Your email address" /></label>
+              <button type="submit" aria-label="Subscribe">→</button>
+            </form>
+          </div>
+        </div>
+        <div class="footer-bottom"><span>© 2024 2rism. All rights reserved.</span><div><a href="#footer">Privacy policy</a><a href="#footer">Terms of service</a></div></div>
+      </div>
+    </footer>
+  </body>
+</html>
